@@ -1,0 +1,15 @@
+{
+  "questions": [
+    {
+      "q": "Where do the deer statues stand?",
+      "options": ["Mandraki harbour", "Lindos acropolis", "Airport"],
+      "answer": "Mandraki harbour",
+      "explain": "The columns at the harbour mouth carry the deer."
+    },
+    {
+      "q": "Which order held Rhodes from 1309?",
+      "options": ["Templars", "Knights Hospitaller", "Teutonic Knights"],
+      "answer": "Knights Hospitaller"
+    }
+  ]
+}

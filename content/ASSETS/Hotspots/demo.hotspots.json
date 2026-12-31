@@ -1,0 +1,41 @@
+{
+  "media": "ASSETS/Hotspots/demo.svg",
+  "options": {
+    "layout": "overlay",
+    "present": "stack",
+    "interrupt": "pause",
+    "height": 400,
+    "numbers": true,
+    "select": "glow",
+    "pins": "dot"
+  },
+  "hotspots": [
+    {
+      "id": "gate",
+      "title": "Mandraki harbour",
+      "body": "Deer statues at the harbour mouth — start of the short circuit.",
+      "label": "start",
+      "x": 22,
+      "y": 58,
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "tower",
+      "title": "Street of the Knights",
+      "body": "Cobbles climb from the commercial harbour toward the palace.",
+      "label": "walk",
+      "x": 68,
+      "y": 32,
+      "color": "#0f766e"
+    },
+    {
+      "id": "yard",
+      "title": "Palace courtyard",
+      "body": "Shade after the climb — end of the harbour walk.",
+      "label": "end",
+      "x": 48,
+      "y": 72,
+      "color": "#b45309"
+    }
+  ]
+}

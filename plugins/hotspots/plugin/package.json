@@ -1,0 +1,7 @@
+{
+  "name": "@quartz-community/hotspots",
+  "version": "0.5.0",
+  "description": "Hydrate md-kit / Hotspots fences on a Quartz site",
+  "type": "module",
+  "main": "./index.js"
+}

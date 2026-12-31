@@ -1,0 +1,13 @@
+{
+  "media": "ASSETS/Hotspots/clip-a.mp4",
+  "options": {
+    "layout": "side",
+    "interrupt": "pause",
+    "height": 320
+  },
+  "hotspots": [
+    { "id": "v1", "title": "Open", "body": "First cue — playback pauses.", "x": 30, "y": 40, "t": 0.4 },
+    { "id": "v2", "title": "Middle", "body": "Second cue.", "x": 55, "y": 50, "t": 1.6 },
+    { "id": "v3", "title": "Close", "body": "Last cue.", "x": 70, "y": 35, "t": 2.8 }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="hotspots">
+  <wpt lat="36.4510" lon="28.2270"><name>Start · Mandraki</name></wpt>
+  <wpt lat="36.4428" lon="28.2274"><name>End · Palace</name></wpt>
+  <trk>
+    <name>Rhodes walk</name>
+    <trkseg>
+      <trkpt lat="36.4510" lon="28.2270"/>
+      <trkpt lat="36.4494" lon="28.2262"/>
+      <trkpt lat="36.4478" lon="28.2254"/>
+      <trkpt lat="36.4464" lon="28.2248"/>
+      <trkpt lat="36.4452" lon="28.2241"/>
+      <trkpt lat="36.4444" lon="28.2236"/>
+      <trkpt lat="36.4436" lon="28.2244"/>
+      <trkpt lat="36.4432" lon="28.2258"/>
+      <trkpt lat="36.4428" lon="28.2274"/>
+    </trkseg>
+  </trk>
+</gpx>

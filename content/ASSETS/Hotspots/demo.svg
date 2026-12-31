@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="560" fill="url(#sky)"/>
+  <rect x="0" y="360" width="1000" height="200" fill="#94a3b8"/>
+  <rect x="120" y="220" width="120" height="180" fill="#475569"/>
+  <polygon points="120,220 180,160 240,220" fill="#334155"/>
+  <rect x="560" y="140" width="100" height="260" fill="#64748b"/>
+  <rect x="580" y="160" width="24" height="36" fill="#e2e8f0"/>
+  <rect x="616" y="160" width="24" height="36" fill="#e2e8f0"/>
+  <rect x="380" y="300" width="200" height="100" fill="#cbd5e1"/>
+  <text x="500" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#0f172a">Hotspots demo</text>
+</svg>

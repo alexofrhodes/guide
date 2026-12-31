@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Guide
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -265,6 +265,10 @@ plugins:
       enableInteraction: true
       darkMode: auto
       exportPadding: 20
+    order: 50
+  - source: "@quartz-community/hotspots"
+    enabled: true
+    options: {}
     order: 50
 layout:
   groups:
